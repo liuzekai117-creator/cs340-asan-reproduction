@@ -79,7 +79,7 @@ Ubuntu 24.04:
 |--------|------------|--------|--------------|
 | Liu Zekai | 1240002302 | liuzekai117-creator | Repository layout and planning documents; ASan environment smoke test and environment recording; bzip2 baseline/ASan measurement pipeline, batch summaries, deviations log and compression-level extension (with AI assistance) |
 | Lin Xiyao | 1240001933 | linxiyao111 | Added the team roster (adf4cb6), benchmarks and results directories (287cef8, 27258f3), and initial experiment-runner skeleton (f9fdcd7) |
-| Liu Fangzhuo | 1240002384 | liufangzhuo272 | Raw-data plots, per-batch statistics and analysis of timing variability (PR #1) |
+| Liu Fangzhuo | 1240002384 | liufangzhuo272 | Raw-data visualization, batch statistics and timing variability analysis (PR #1). Follow-up statistical analysis of 80 measured runs, dual-clock discrepancies, memory overhead visualization and reproducible Python analysis script (7d73402). Final integration and v1.0 tag update (0d57795). |
 
 ## Repository layout
 
